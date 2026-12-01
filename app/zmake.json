@@ -1,0 +1,11 @@
+{
+  "def_format": "TGA-P",
+  "auto_rgba": true,
+  "encode_mode": "dialog",
+  "package_extension": "bin",
+  "esbuild": false,
+  "with_uglifyjs": false,
+  "with_zepp_preview": false,
+  "add_preview_asset": false,
+  "with_adb": false
+}

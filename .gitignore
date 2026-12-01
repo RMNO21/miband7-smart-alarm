@@ -1,0 +1,9 @@
+.venv/
+tools/
+preview/
+app/build/
+app/dist/*.zip
+app/dist/infos.xml
+__pycache__/
+*.pyc
+.DS_Store

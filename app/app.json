@@ -1,0 +1,51 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appIdType": 0,
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "appId": 247819,
+    "appName": "Smart Alarm",
+    "icon": "icon.png",
+    "vender": "SmartUtils",
+    "description": "Temporary & 20-step wake alarm with 3s snooze and +8h quick sleep"
+  },
+  "permissions": [
+    "device:os.alarm",
+    "data:user.hd.step"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "1.0.0",
+      "target": "1.0.1",
+      "minVersion": "1.0.0"
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "Smart Alarm"
+    }
+  },
+  "defaultLanguage": "en-US",
+  "debug": false,
+  "module": {
+    "page": {
+      "pages": [
+        "page/index",
+        "page/add",
+        "page/ring",
+        "page/settings"
+      ],
+      "window": {
+        "navigationBarBackgroundColor": "#000000",
+        "navigationBarTextStyle": "white",
+        "navigationBarTitleText": "Smart Alarm",
+        "backgroundColor": "#000000",
+        "backgroundTextStyle": "light"
+      }
+    }
+  }
+}
